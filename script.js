@@ -106,9 +106,8 @@ const validSites = sites.filter((site) => {
   return false;
 });
 
-const fundraiserSite = validSites.find((site) => site.isFundraiser);
-if (fundraiserSite) {
-  fundraiserButton.href = fundraiserSite.url;
+const fundraiserSites = validSites.filter((site) => site.category === "Vaquinha");
+if (fundraiserSites.length > 0) {
   fundraiserButton.hidden = false;
 }
 
@@ -211,6 +210,15 @@ function renderSites() {
 }
 
 searchInput.addEventListener("input", renderSites);
+fundraiserButton.addEventListener("click", (event) => {
+  event.preventDefault();
+  selectedCategory = "Vaquinha";
+  searchInput.value = "";
+  renderFilters();
+  renderSites();
+  document.querySelector("#links-title").scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
 document.addEventListener("keydown", (event) => {
   if (event.key === "/" && document.activeElement !== searchInput) {
     event.preventDefault();
