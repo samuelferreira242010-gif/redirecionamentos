@@ -102,9 +102,19 @@ const sites = [
       category: "Compras",
       initials: "./carrinho.png",
       color: "#32845e",
-      background: "#eaf3ec",
+      background: "#ffffff",
       isFundraiser: false,
-    }
+    },
+    {
+      name: "ZW_Store",
+      url: "https://macedosamuel-creator.github.io/ZwStore/",
+      description: "Compre produtos com desconto.",
+      category: "Compras",
+      initials: "./Sacola.jpg.jpeg",
+      color: "#000000",
+      background: "#000000",
+      isFundraiser: false,
+    },
 ];
 
 const searchInput = document.querySelector("#site-search");
