@@ -86,15 +86,25 @@ const sites = [
     isFundraiser: true,
   },  
   {
-    name: "Arrecadação para Adolescente",
-    url:"https://samuelferreira242010-gif.github.io/arrecada-o/",
-    description: "Ajude nesta arrecadação.",
-    category: "Vaquinha",
-    initials: "./financiamento-colaborativo.png",
-    color: "#d84a3a",
-    background: "#fff0ed",
-    isFundraiser: true,
-  }
+      name: "Arrecadação para Adolescente",
+      url:"https://samuelferreira242010-gif.github.io/arrecada-o/",
+      description: "Ajude nesta arrecadação.",
+      category: "Vaquinha",
+      initials: "./financiamento-colaborativo.png",
+      color: "#d84a3a",
+      background: "#fff0ed",
+      isFundraiser: true,
+    },
+    {
+      name: "Meli",
+      url: "https://samuelferreira242010-gif.github.io/loja_redi/",
+      description: "Compre produtos com desconto.",
+      category: "Compras",
+      initials: "./carrinho.png",
+      color: "#32845e",
+      background: "#eaf3ec",
+      isFundraiser: false,
+    }
 ];
 
 const searchInput = document.querySelector("#site-search");
@@ -163,6 +173,9 @@ function createSiteCard(site) {
   if (typeof imagePath === "string" && /\.(?:avif|gif|jpe?g|png|svg|webp)(?:[?#].*)?$/i.test(imagePath)) {
     const image = document.createElement("img");
     image.className = "site-icon-image";
+    if (/carrinho\.png(?:[?#].*)?$/i.test(imagePath)) {
+      image.classList.add("cart-icon-image");
+    }
     image.src = imagePath;
     image.alt = "";
     image.addEventListener("error", () => {

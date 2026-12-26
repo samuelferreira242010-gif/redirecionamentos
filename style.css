@@ -281,6 +281,11 @@ h2 span {
   object-fit: contain;
 }
 
+.site-icon-image.cart-icon-image {
+  width: 29px;
+  height: 29px;
+}
+
 .external-icon {
   color: #a2aba4;
   font-size: 17px;
