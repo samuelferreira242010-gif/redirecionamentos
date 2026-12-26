@@ -84,6 +84,16 @@ const sites = [
     color: "#d84a3a",
     background: "#fff0ed",
     isFundraiser: true,
+  },  
+  {
+    name: "Arrecadação para Adolescente",
+    url:"https://samuelferreira242010-gif.github.io/arrecada-o/",
+    description: "Ajude nesta arrecadação.",
+    category: "Vaquinha",
+    initials: "./financiamento-colaborativo.png",
+    color: "#d84a3a",
+    background: "#fff0ed",
+    isFundraiser: true,
   }
 ];
 
